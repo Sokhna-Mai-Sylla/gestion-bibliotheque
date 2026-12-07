@@ -1,0 +1,231 @@
+{
+    "livres": [
+        {
+            "isbn": "0017",
+            "titre": "Sindidi",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2017,
+            "categorie": "Xassida",
+            "quantite": 5,
+            "disponibles": 4
+        },
+        {
+            "isbn": "0020",
+            "titre": "Rabbi Bima Yashrahou",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2018,
+            "categorie": "Xassida",
+            "quantite": 6,
+            "disponibles": 6
+        },
+        {
+            "isbn": "0022",
+            "titre": "Raditou",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2023,
+            "categorie": "Xassida",
+            "quantite": 2,
+            "disponibles": 2
+        },
+        {
+            "isbn": "0016",
+            "titre": "Touhfatou",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2021,
+            "categorie": "Xassida",
+            "quantite": 4,
+            "disponibles": 4
+        },
+        {
+            "isbn": "0222",
+            "titre": "Masalikul Jinan",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2017,
+            "categorie": "Xam Xam",
+            "quantite": 3,
+            "disponibles": 3
+        },
+        {
+            "isbn": "0024",
+            "titre": "Mawahibul khudossi",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2020,
+            "categorie": "Xam Xam",
+            "quantite": 2,
+            "disponibles": 2
+        },
+        {
+            "isbn": "0013",
+            "titre": "Tazawudus sikhar",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2014,
+            "categorie": "Xam Xam",
+            "quantite": 4,
+            "disponibles": 3
+        },
+        {
+            "isbn": "0018",
+            "titre": "Jawartou",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2012,
+            "categorie": "Xassida",
+            "quantite": 3,
+            "disponibles": 3
+        },
+        {
+            "isbn": "0011",
+            "titre": "Sahadatu tulab",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2010,
+            "categorie": "Xam Xam",
+            "quantite": 1,
+            "disponibles": 1
+        },
+        {
+            "isbn": "0112",
+            "titre": "Wakana haqqan",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2016,
+            "categorie": "Xassida",
+            "quantite": 3,
+            "disponibles": 2
+        },
+        {
+            "isbn": "0028",
+            "titre": "Matlabul Fawzeyni",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2019,
+            "categorie": "Xassida",
+            "quantite": 2,
+            "disponibles": 2
+        },
+        {
+            "isbn": "0029",
+            "titre": "Assirou",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2015,
+            "categorie": "Xassida",
+            "quantite": 1,
+            "disponibles": 0
+        },
+        {
+            "isbn": "0000",
+            "titre": "Midadi",
+            "auteur": "Cheikh Ahmadou Bamba",
+            "editeur": "Non renseigné",
+            "annee": 2026,
+            "categorie": "Xassida",
+            "quantite": 2,
+            "disponibles": 2
+        }
+    ],
+    "adherents": [
+        {
+            "id_adherent": "AD001",
+            "nom": "Fall",
+            "prenom": "Awa",
+            "contact": "776266586"
+        },
+        {
+            "id_adherent": "AD002",
+            "nom": "Seck",
+            "prenom": "Diarra",
+            "contact": "781085513"
+        },
+        {
+            "id_adherent": "AD003",
+            "nom": "Diop",
+            "prenom": "Moussa",
+            "contact": "778273244"
+        },
+        {
+            "id_adherent": "AD004",
+            "nom": "Diagne",
+            "prenom": "Amy",
+            "contact": "763245513"
+        },
+        {
+            "id_adherent": "AD005",
+            "nom": "Ndiaye",
+            "prenom": "Omar",
+            "contact": "778990976"
+        }
+    ],
+    "emprunts": [
+        {
+            "isbn": "0112",
+            "id_adherent": "AD003",
+            "date_emprunt": "2026-11-05",
+            "date_retour_prevue": "2026-11-19",
+            "date_retour": null
+        },
+        {
+            "isbn": "0112",
+            "id_adherent": "AD001",
+            "date_emprunt": "2026-10-22",
+            "date_retour_prevue": "2026-11-05",
+            "date_retour": "2026-11-09"
+        },
+        {
+            "isbn": "0112",
+            "id_adherent": "AD002",
+            "date_emprunt": "2026-11-01",
+            "date_retour_prevue": "2026-11-15",
+            "date_retour": "2026-11-09"
+        },
+        {
+            "isbn": "0024",
+            "id_adherent": "AD003",
+            "date_emprunt": "2026-10-24",
+            "date_retour_prevue": "2026-11-07",
+            "date_retour": "2026-11-11"
+        },
+        {
+            "isbn": "0013",
+            "id_adherent": "AD001",
+            "date_emprunt": "2026-11-09",
+            "date_retour_prevue": "2026-11-23",
+            "date_retour": null
+        },
+        {
+            "isbn": "0029",
+            "id_adherent": "AD002",
+            "date_emprunt": "2026-11-07",
+            "date_retour_prevue": "2026-11-21",
+            "date_retour": null
+        },
+        {
+            "isbn": "0024",
+            "id_adherent": "AD005",
+            "date_emprunt": "2026-11-09",
+            "date_retour_prevue": "2026-11-23",
+            "date_retour": "2026-11-10"
+        },
+        {
+            "isbn": "0020",
+            "id_adherent": "AD003",
+            "date_emprunt": "2026-11-06",
+            "date_retour_prevue": "2026-11-20",
+            "date_retour": "2026-11-09"
+        },
+        {
+            "isbn": "0017",
+            "id_adherent": "AD005",
+            "date_emprunt": "2026-10-26",
+            "date_retour_prevue": "2026-11-09",
+            "date_retour": null
+        }
+    ]
+}
