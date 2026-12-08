@@ -10,8 +10,8 @@ Application de bureau en Python (programmation orientée objet) pour gérer une 
 - Statistiques
 
 ## Captures d'écran
-![Catalogue](captures/catalogue.png)
-![Emprunts](captures/emprunts.png)
+![Catalogue](captures/catalogue.png.png)
+![Emprunts](captures/emprunts.png.png)
 
 ## Lancer l'application
     python main.py
